@@ -1,0 +1,33 @@
+{
+  "result": {
+    "env_id": "MiniGrid-KeyCorridorS3R3-v0",
+    "frames": 1171456,
+    "train_success": 0.97,
+    "eval_success": 0.94,
+    "eval_mean_steps": 74.39,
+    "solved": true,
+    "seconds": 359.8
+  },
+  "config": {
+    "env_id": "MiniGrid-KeyCorridorS3R3-v0",
+    "max_frames": 5000000,
+    "seed": 0,
+    "num_envs": 32,
+    "rollout": 128,
+    "recurrence": 16,
+    "epochs": 4,
+    "minibatches": 4,
+    "lr": 0.001,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "clip": 0.2,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "novelty_coef": 0.01,
+    "novelty_fades": true,
+    "stop_success": 0.97,
+    "stop_window": 200,
+    "eval_episodes": 100
+  }
+}

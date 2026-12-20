@@ -1,0 +1,32 @@
+[project]
+name = "minigrid-agent"
+version = "0.1.0"
+description = "Recurrent PPO with an episodic novelty bonus for MiniGrid and BabyAI"
+readme = "README.md"
+authors = [
+    { name = "Ilter Kemal", email = "ilter.kemal@pfizer.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium>=1.4.0",
+    "minigrid[wfc]>=3.3.0",
+    "numpy>=2.5.5",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+minigrid-agent = "minigrid_agent.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.177.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 110

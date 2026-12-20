@@ -1,0 +1,35 @@
+{
+  "result": {
+    "env_id": "MiniGrid-ObstructedMaze-2Dlhb-v1",
+    "frames": 11665408,
+    "train_success": 0.9556288032454361,
+    "eval_success": 0.97,
+    "eval_mean_steps": 113.05,
+    "solved": true,
+    "seconds": 190.8
+  },
+  "config": {
+    "env_id": "MiniGrid-ObstructedMaze-2Dlhb-v1",
+    "max_frames": 150000000,
+    "seed": 0,
+    "updates_per_call": 8,
+    "stop_success": 0.95,
+    "eval_episodes": 100,
+    "backend": "navix-jax"
+  },
+  "hyper": {
+    "num_envs": 1024,
+    "rollout": 16,
+    "reset_every": 16,
+    "epochs": 4,
+    "minibatches": 4,
+    "lr": 0.0005,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "clip": 0.2,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "novelty_coef": 0.01
+  }
+}
